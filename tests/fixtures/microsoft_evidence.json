@@ -1,0 +1,123 @@
+{
+  "identity": {
+    "requested_name": "Microsoft",
+    "resolved_name": "Microsoft",
+    "website": "https://www.microsoft.com/",
+    "wikidata_id": "Q2283",
+    "wikipedia_title": "Microsoft",
+    "resolution_method": "offline test fixture",
+    "candidates": ["Microsoft"]
+  },
+  "sources": [
+    {
+      "id": "src_wikidata_microsoft",
+      "title": "Microsoft - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2283",
+      "source_type": "wikidata",
+      "retrieved_at": "2026-06-07T08:00:00+00:00",
+      "excerpt": "Structured statements for inception, headquarters, industry, leadership, and website.",
+      "publisher": "Wikidata"
+    },
+    {
+      "id": "src_wikipedia_microsoft",
+      "title": "Microsoft",
+      "url": "https://en.wikipedia.org/wiki/Microsoft",
+      "source_type": "wikipedia",
+      "retrieved_at": "2026-06-07T08:00:00+00:00",
+      "excerpt": "Microsoft is an American multinational corporation and technology conglomerate.",
+      "publisher": "Wikipedia"
+    },
+    {
+      "id": "src_microsoft_about",
+      "title": "About Microsoft",
+      "url": "https://www.microsoft.com/en-us/about",
+      "source_type": "official",
+      "retrieved_at": "2026-06-07T08:00:00+00:00",
+      "excerpt": "Official Microsoft company information.",
+      "publisher": "microsoft.com"
+    },
+    {
+      "id": "src_microsoft_products",
+      "title": "Explore Microsoft products and services",
+      "url": "https://www.microsoft.com/en-us/microsoft-products-and-apps",
+      "source_type": "official",
+      "retrieved_at": "2026-06-07T08:00:00+00:00",
+      "excerpt": "Official product and service directory.",
+      "publisher": "microsoft.com"
+    }
+  ],
+  "facts": [
+    {
+      "key": "overview",
+      "label": "Overview",
+      "value": "Microsoft is an American multinational corporation and technology conglomerate headquartered in Redmond, Washington.",
+      "source_ids": ["src_wikipedia_microsoft"],
+      "confidence": 0.0,
+      "status": "supported",
+      "conflict_values": [],
+      "category": "overview"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "value": "1975-04-04",
+      "source_ids": ["src_wikidata_microsoft"],
+      "confidence": 0.0,
+      "status": "supported",
+      "conflict_values": [],
+      "category": "core"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "value": "Redmond",
+      "source_ids": ["src_wikidata_microsoft"],
+      "confidence": 0.0,
+      "status": "supported",
+      "conflict_values": [],
+      "category": "core"
+    },
+    {
+      "key": "industry",
+      "label": "Industry",
+      "value": "software industry",
+      "source_ids": ["src_wikidata_microsoft"],
+      "confidence": 0.0,
+      "status": "supported",
+      "conflict_values": [],
+      "category": "core"
+    },
+    {
+      "key": "leadership",
+      "label": "Leadership",
+      "value": "Chief executive: Satya Nadella; Founder(s): Bill Gates, Paul Allen",
+      "source_ids": ["src_wikidata_microsoft"],
+      "confidence": 0.0,
+      "status": "supported",
+      "conflict_values": [],
+      "category": "core"
+    },
+    {
+      "key": "website",
+      "label": "Website",
+      "value": "https://www.microsoft.com/",
+      "source_ids": ["src_wikidata_microsoft", "src_microsoft_about"],
+      "confidence": 0.0,
+      "status": "supported",
+      "conflict_values": [],
+      "category": "core"
+    },
+    {
+      "key": "offering_1",
+      "label": "Offering",
+      "value": "Explore Microsoft products and services",
+      "source_ids": ["src_microsoft_products"],
+      "confidence": 0.0,
+      "status": "supported",
+      "conflict_values": [],
+      "category": "offering"
+    }
+  ],
+  "warnings": ["Offline fixture intentionally omits recent news."]
+}
+
